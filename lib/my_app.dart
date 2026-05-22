@@ -18,7 +18,6 @@ class MyApp extends StatelessWidget {
                 fontSize: 25,
                 fontWeight: FontWeight.w700),),
         ),
-        body: DemoPratise()
       ),
     );
   }
